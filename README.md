@@ -7,6 +7,17 @@ Minimal dependencies - standart toolchain ([gcc](https://gcc.gnu.org/), [binutil
 
 
 
+## Install :rocket:
+
+
+```
+git clone https://github.com/hexmuse/ASM-fetch.git
+```
+
+
+
+
+
 ## Build :hammer:
 
  Makefile
